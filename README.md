@@ -4,3 +4,4 @@
 
 - [Original feeder camera](feedercam/) — Blender model and STL files.
 - [2026 gravity feeder](feedercam_v2/) — STEP assembly and illustrated assembly guide.
+- [Exit camera](exitcam/) — FreeCAD model, STL and renders.
